@@ -1,0 +1,11 @@
+{
+  "architecture": "MobileNetV2",
+  "dataset": "Yawn_Eye",
+  "img_size": 224,
+  "label_positif": "Closed/Drowsy",
+  "alasan_pemilihan": "selisih recall tidak signifikan (p=0.263); dipilih backbone lebih kecil",
+  "acc": 0.9890710382513661,
+  "f1": 0.9890164856442125,
+  "auc": 1.0,
+  "recall_pos": 0.9649122807017544
+}
