@@ -1,0 +1,17 @@
+streamlit>=1.40
+streamlit-webrtc>=0.60
+av
+opencv-python-headless
+numpy
+pandas
+plotly
+Pillow
+huggingface_hub
+ultralytics
+# Samakan versi dengan Colab agar bobot .weights.h5 termuat: jalankan `import tensorflow as tf; print(tf.__version__)`
+# di notebook lalu ganti baris di bawah, mis. tensorflow-cpu==2.19.0
+tensorflow-cpu
+# PyTorch versi CPU (jauh lebih kecil daripada versi CUDA)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
