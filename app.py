@@ -247,7 +247,7 @@ with tab_about:
 3. **Crop mata** memotong dua area mata secara geometrik dari kotak wajah, lalu **CNN** (MobileNetV2, 224 px) memberi P(Closed/Drowsy).
 4. **Mesin keputusan**: PERCLOS pada jendela 6 detik + hysteresis (masuk 0,60 / keluar 0,35) + debounce 1,5 detik → AWAKE / WARNING / ALERT / NO_SIGNAL.
 
-## Batasan (jujur)
+## Batasan
 - Demo ini berjalan di **CPU server bersama**; FPS jauh di bawah GPU. Angka latensi resmi ada di tab *Hasil Revisi* dan berasal dari benchmark terpisah.
 - Classifier dilatih pada citra mata dataset publik (Yawn_Eye). Pada evaluasi lintas-dataset (wajah DDD) kinerjanya mendekati acak — lihat ablasi di tab *Hasil Revisi*. Hasil CV Yawn_Eye tinggi, tetapi belum tentu mewakili kondisi berkendara nyata.
 - Ambang temporal (0,60 / 0,35 / 1,5 s) adalah nilai awal; validasi pada video nyata mengikuti notebook (sel 11–12).
