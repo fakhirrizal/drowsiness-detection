@@ -1,0 +1,75 @@
+/* ===== Tema modern untuk Deteksi Kantuk Pengemudi ===== */
+
+.stApp {
+    background: radial-gradient(circle at 10% 0%, #1e1b4b 0%, #0f0f1a 45%, #0a0a12 100%);
+}
+
+h1, h2, h3 {
+    font-family: 'Segoe UI', 'Inter', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+/* Kartu status utama */
+.status-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 22px 26px;
+    border-radius: 18px;
+    margin-bottom: 14px;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: all 0.3s ease;
+}
+.status-icon { font-size: 34px; line-height: 1; }
+.status-label { font-size: 20px; font-weight: 700; color: #f5f5f7; }
+
+.status-awake     { background: linear-gradient(135deg, rgba(22,163,74,0.18), rgba(22,163,74,0.05)); }
+.status-warning   { background: linear-gradient(135deg, rgba(234,179,8,0.22), rgba(234,179,8,0.06));
+                     animation: pulse-warning 1.6s infinite; }
+.status-alert     { background: linear-gradient(135deg, rgba(220,38,38,0.30), rgba(220,38,38,0.08));
+                     animation: pulse-alert 0.9s infinite; border-color: rgba(220,38,38,0.5); }
+.status-nosignal  { background: linear-gradient(135deg, rgba(148,163,184,0.18), rgba(148,163,184,0.05)); }
+
+@keyframes pulse-alert {
+    0%   { box-shadow: 0 0 0 0 rgba(220,38,38,0.55); }
+    70%  { box-shadow: 0 0 0 16px rgba(220,38,38,0); }
+    100% { box-shadow: 0 0 0 0 rgba(220,38,38,0); }
+}
+@keyframes pulse-warning {
+    0%   { box-shadow: 0 0 0 0 rgba(234,179,8,0.35); }
+    70%  { box-shadow: 0 0 0 10px rgba(234,179,8,0); }
+    100% { box-shadow: 0 0 0 0 rgba(234,179,8,0); }
+}
+
+/* Kartu generik */
+.info-card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 18px 20px;
+    margin-bottom: 12px;
+}
+
+/* Video frame border */
+.video-frame img {
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #14142b 0%, #0d0d18 100%);
+}
+
+/* Badge kecil */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(124,58,237,0.2);
+    color: #c4b5fd;
+    border: 1px solid rgba(124,58,237,0.4);
+}
